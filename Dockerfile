@@ -1,4 +1,4 @@
-FROM quay.io/arkmq-org/arkmq-org-broker-kubernetes@sha256:e42956655870701a804110f26f87dc0670a26296579ca3b10c6e76869b645f39
+FROM quay.io/arkmq-org/arkmq-org-broker-kubernetes@sha256:f8b6e983d0b5d9fa0b8afaab757f6a49f1fc51776bc2e46d161626c4e0f602c4
 
 USER root
 
